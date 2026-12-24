@@ -5,7 +5,7 @@
   <sub>Mohamed bin Zayed University of Artificial Intelligence</sub>
 </p>
 <p align="center">
-  <strong>ICLR 2027</strong> &nbsp;·&nbsp; <a href="https://openreview.net/pdf?id=UXvjrUh7KS">Paper (PDF)</a> &nbsp;·&nbsp; <a href="https://openreview.net/forum?id=UXvjrUh7KS">OpenReview</a> &nbsp;·&nbsp; <a href="#citation">BibTeX</a>
+  <strong>ICLR 2027</strong> &nbsp;·&nbsp; <a href="https://arxiv.org/pdf/2612.39637">Paper (PDF)</a> &nbsp;·&nbsp; <a href="https://arxiv.org/abs/2612.39637">arXiv</a> &nbsp;·&nbsp; <a href="#citation">BibTeX</a>
 </p>
 <p align="center"><em>Code release planned for mid-January 2027.</em></p>
 
@@ -51,6 +51,6 @@ A vision-language model counts **two cars**. Would you trust it equally if three
   author    = {Liu, Yuyang and Cao, Meng and Zhang, Jian and Zhao, Haoze},
   booktitle = {International Conference on Learning Representations},
   year      = {2027},
-  url       = {https://openreview.net/forum?id=UXvjrUh7KS}
+  url       = {https://arxiv.org/abs/2612.39637}
 }
 ```
